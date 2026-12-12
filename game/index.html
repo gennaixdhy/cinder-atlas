@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cinder Atlas - a roguelike deckbuilder of ember and tide</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+    background: #0a1622;
+    background: radial-gradient(1200px 700px at 50% 18%, #17384f 0%, #0a1622 62%);
+    font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    box-sizing: border-box;
+    padding: 14px;
+    gap: 10px;
+  }
+  #game {
+    width: min(1280px, 98vw);
+    aspect-ratio: 16 / 9;
+    height: auto;
+    border-radius: 14px;
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65), 0 0 0 2px rgba(255, 190, 90, 0.35);
+    cursor: pointer;
+    background: #0d2438;
+  }
+  p {
+    margin: 0;
+    color: #8fa8bc;
+    font-size: 14px;
+    text-align: center;
+  }
+  p strong { color: #ffd98a; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Cinder Atlas game canvas"></canvas>
+<p><strong>Cinder Atlas</strong> - click cards and targets, keys 1-9 play cards, Space ends the turn, D views your deck, M mutes.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
